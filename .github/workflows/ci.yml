@@ -39,4 +39,4 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Report gradle dependencies diff
-        uses: be-hase/gradle-dependency-diff-action@b371bc71a47779fea4ca94a39a3c968137057d6b # v2.0.1
+        uses: be-hase/gradle-dependency-diff-action@dcea1614912b7225d0dee68d3d9483a6e254ac2b # v2.0.3
